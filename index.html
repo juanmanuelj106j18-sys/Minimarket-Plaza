@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <meta charset="UTF-8">
+    <title>Minimarket Plaza</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- -->
+
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2 class="logo">
+                <span class="material-symbols-outlined">store</span>
+                Minimarket Plaza
+            </h2>
+            <nav>
+                <ul>
+                    <li id="btnInicio" class="active">
+                        <span class="material-symbols-outlined">home</span>
+                        Inicio
+                    </li>
+
+                    <li id="btnProductos">
+                        <span class="material-symbols-outlined">shopping_cart</span>
+                        Productos
+                    </li>
+
+                    <li id="btnInventario">
+                        <span class="material-symbols-outlined">inventory_2</span>
+                        Inventario
+                    </li>
+
+                    <li id="btnProveedores">
+                        <span class="material-symbols-outlined">local_shipping</span>
+                        Proveedores
+                    </li>
+
+                    <li id="btnReportes">
+                        <span class="material-symbols-outlined">bar_chart</span>
+                        Reportes
+                    </li>
+
+                    <li id="btnUsuarios">
+                        <span class="material-symbols-outlined">group</span>
+                        Usuarios
+                    </li>
+
+                </ul>
+            </nav>
+
+            <div class="logout">
+                <button class="btn-logout">Cerrar sesión</button>
+            </div>
+        </aside>
+
+        <!-- Main -->
+        <main class="main">
+
+            <!-- Header -->
+            <header class="header">
+                <h1>Inicio</h1>
+
+                <button class="user">
+                    <span class="material-symbols-outlined user-icon">person</span>
+                    Administrador
+                </button>
+            </header>
+
+            <!-- ===== MODULO INICIO ===== -->
+            <section class="inicio" id="modInicio">
+
+                <section class="cards">
+
+                    <article class="card">
+                        <h3>Total de productos</h3>
+                        <div class="card-info">
+                            <span class="icon azul material-symbols-outlined">shopping_cart</span>
+                            <p id="totalProductos">0</p>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <h3>Stock total</h3>
+                        <div class="card-info">
+                            <span class="icon verde material-symbols-outlined">inventory_2</span>
+                            <p id="stockTotal">0</p>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <h3>Productos bajos</h3>
+                        <div class="card-info">
+                            <span class="icon rojo material-symbols-outlined">shopping_cart</span>
+                            <p id="productosBajos">0</p>
+                        </div>
+                    </article>
+
+                </section>
+
+                <section class="alertas">
+                    <h3>Alertas de inventario</h3>
+                    <p id="mensajeAlerta">No hay alertas de inventario</p>
+                </section>
+
+            </section>
+
+            <!-- =====/// //////MODULO PRODUCTOS/////////// ===== -->
+            <section class="productos" id="modProductos">
+
+
+                <div class="productos-header">
+                    <div>
+                        <p>Administra los productos registrados en el sistema</p>
+                    </div>
+
+                    <div class="productos-botones">
+                        <button class="btn azul-btn">
+                            <span class="material-symbols-outlined">add</span>
+                            Agregar Producto
+                        </button>
+
+                        <button class="btn naranja-btn">
+                            <span class="material-symbols-outlined">edit</span>
+                            Editar Producto
+                        </button>
+
+                        <button class="btn rojo-btn">
+                            <span class="material-symbols-outlined">delete</span>
+                            Eliminar Producto
+                        </button>
+                    </div>
+                </div>
+
+                <div class="productos-filtros">
+                    <input type="text" placeholder="Buscar producto..." class="input-buscar">
+
+                    <select class="filtro-categoria">
+                        <option>Todas las categorías</option>
+                    </select>
+                </div>
+
+                <div class="tabla-container">
+
+                    <table class="tabla-productos">
+
+
+                        <thead>
+                            <tr>
+                                <th>Código</th>
+                                <th>Nombre del producto</th>
+                                <th>Categoría</th>
+                                <th>Precio de compra</th>
+                                <th>Precio de venta</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <!-- SIN DATOS -->
+                        </tbody>
+
+                    </table>
+                </div>
+
+                <!-- PAGINIZACION BOTONES////////// -->
+
+                <div class="paginacion">
+
+                    <span id="infoProductos">Mostrando 0 de 0 productos</span>
+
+                    <div class="botones-paginacion">
+
+                        <button id="btnAnterior">
+                            <span class="material-symbols-outlined">chevron_left</span>
+                        </button>
+
+                        <div id="numerosPaginas" class="numeros"></div>
+
+                        <button id="btnSiguiente">
+                            <span class="material-symbols-outlined">chevron_right</span>
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+            </section>
+
+            <!-- =====//////// MODULO INVENTARIO/////// ===== -->
+            <section class="inventario" id="modInventario" style="display:none;">
+
+                <!-- HEADER -->
+                <div class="inventario-top">
+
+                    <div class="inventario-titulo">
+                        <p>Consulta y controla el stock de los productos.</p>
+                    </div>
+                    <!-- BOTONES INVENTARIO -->
+                    <div class="inventario-botones">
+
+                        <button class="btn verde-btn">
+                            <span class="icon-btn verde">
+                                <span class="material-symbols-outlined">south</span>
+                            </span>
+                            Registrar entrada
+                        </button>
+
+                        <button class="btn azul-btn">
+                            <span class="icon-btn azul">
+                                <span class="material-symbols-outlined">north</span>
+                            </span>
+                            Registrar salida
+                        </button>
+
+                        <button class="btn gris-btn">
+                            <span class="icon-btn gris">
+                                <span class="material-symbols-outlined">history</span>
+                            </span>
+                            Ver historial
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- CARDS INVENTARIO -->
+                <div class="inventario-cards">
+
+                    <div class="card-inv">
+                        <div class="card-icon azul">
+                            <span class="material-symbols-outlined">shopping_cart</span>
+                        </div>
+                        <div>
+                            <p>Total de productos</p>
+                            <h3>0</h3>
+                        </div>
+                    </div>
+
+                    <div class="card-inv">
+                        <div class="card-icon verde">
+                            <span class="material-symbols-outlined">inventory_2</span>
+                        </div>
+                        <div>
+                            <p>Stock total</p>
+                            <h3>0</h3>
+                        </div>
+                    </div>
+
+                    <div class="card-inv">
+                        <div class="card-icon rojo">
+                            <span class="material-symbols-outlined">warning</span>
+                        </div>
+                        <div>
+                            <p>Productos bajos</p>
+                            <h3>0</h3>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- FILTROS INVENTARIO -->
+                <div class="inventario-filtros">
+                    <input type="text" placeholder="Buscar producto...">
+
+                    <select>
+                        <option>Todas las categorías</option>
+                    </select>
+
+                    <select>
+                        <option>Todos los estados</option>
+                    </select>
+
+                    <select>
+                        <option>Todos los proveedores</option>
+                    </select>
+
+                    <button class="btn gris-btn">Limpiar filtros</button>
+                </div>
+
+                <!-- TABLA INVENTARIO -->
+                <div class="tabla-container">
+                    <table class="tabla-productos">
+                        <thead>
+                            <tr>
+                                <th>Código</th>
+                                <th>Producto</th>
+                                <th>Categoría</th>
+                                <th>Proveedor</th>
+                                <th>Stock actual</th>
+                                <th>Stock mínimo</th>
+                                <th>Estado</th>
+                                <th>Último movimiento</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <!-- SIN DATOS -->
+                        </tbody>
+                    </table>
+                </div>
+
+            </section>
+
+            <!-- ===== MODULO PROVEEDORES ===== -->
+            <section class="proveedores" id="modProveedores" style="display:none;">
+
+                <!-- HEADER -->
+                <div class="proveedores-header">
+                    <div>
+                        <p>Gestiona la información de tus proveedores.</p>
+                    </div>
+
+                    <button class="btn azul-btn">
+                        <span class="material-symbols-outlined">add</span>
+                        Nuevo Proveedor
+                    </button>
+                </div>
+
+                <!-- FILTROS -->
+                <div class="proveedores-filtros">
+
+                    <input type="text" placeholder="Buscar proveedor...">
+
+                    <select>
+                        <option>Todos los estados</option>
+                    </select>
+
+                    <button class="btn gris-btn">Limpiar filtros</button>
+
+                </div>
+
+                <!-- TABLA -->
+                <div class="tabla-container">
+                    <table class="tabla-productos">
+
+                        <thead>
+                            <tr>
+                                <th>Proveedor</th>
+                                <th>NIT / Cédula</th>
+                                <th>Teléfono</th>
+                                <th>Ciudad</th>
+                                <th>Estado</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <!-- SIN DATOS -->
+                        </tbody>
+
+                    </table>
+                </div>
+
+            </section>
+
+            <!-- ===== MODULO REPORTES ===== -->
+            <section class="reportes" id="modReportes" style="display:none;">
+
+                <!-- HEADER -->
+                <div class="reportes-header">
+                    <div>
+                        <p>Genera y descarga reportes del sistema.</p>
+                    </div>
+                </div>
+
+                <!-- FILTROS -->
+                <div class="reportes-filtros">
+
+                    <div class="grupo-fecha">
+                        <label>Desde</label>
+                        <input type="date">
+                    </div>
+
+                    <div class="grupo-fecha">
+                        <label>Hasta</label>
+                        <input type="date">
+                    </div>
+
+                    <button class="btn azul-btn">
+                        <span class="material-symbols-outlined">search</span>
+                        Buscar
+                    </button>
+
+                    <button class="btn verde-btn">
+                        <span class="material-symbols-outlined">download</span>
+                        Descargar reporte
+                    </button>
+
+                </div>
+
+                <!-- CONTENEDOR VACÍO -->
+                <div class="tabla-container">
+                    <p style="color:#777;">Aquí se mostrarán los reportes generados.</p>
+                </div>
+
+            </section>
+
+            <!-- ===== MODULO USUARIOS ===== -->
+            <section class="usuarios" id="modUsuarios" style="display:none;">
+
+                <!-- HEADER -->
+                <div class="usuarios-header">
+                    <div>
+                        <p>Gestiona los usuarios que tienen acceso al sistema.</p>
+                    </div>
+
+                    <button class="btn azul-btn">
+                        <span class="material-symbols-outlined">add</span>
+                        Nuevo usuario
+                    </button>
+                </div>
+
+                <!-- FILTROS -->
+                <div class="usuarios-filtros">
+
+                    <input type="text" placeholder="Buscar usuario...">
+
+                    <select>
+                        <option>Todos los roles</option>
+                    </select>
+
+                    <select>
+                        <option>Todos los estados</option>
+                    </select>
+
+                </div>
+
+                <!-- TABLA -->
+                <div class="tabla-container">
+                    <table class="tabla-productos">
+
+                        <thead>
+                            <tr>
+                                <th>Usuario</th>
+                                <th>Cédula</th>
+                                <th>Correo electrónico</th>
+                                <th>Teléfono</th>
+                                <th>Rol</th>
+                                <th>Estado</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <!-- SIN DATOS -->
+                        </tbody>
+
+                    </table>
+                </div>
+
+            </section>
+
+
+            <!-- ===== MODAL AGREGAR PRODUCTO ===== -->
+            <div class="modal" id="modalAgregar">
+
+                <div class="modal-contenido">
+
+                    <!-- Header -->
+                    <div class="modal-header">
+                        <h2>Agregar Producto</h2>
+                        <span class="cerrar" id="cerrarModal">&times;</span>
+                    </div>
+
+                    <!-- Body -->
+                    <div class="modal-body">
+
+                        <label>Código</label>
+                        <input type="text" id="codigoProducto" placeholder="Ej: A1B2C3">
+
+                        <label>Nombre</label>
+                        <input type="text" id="nombreProducto" placeholder="Nombre del producto">
+
+                        <div class="fila">
+                            <div>
+                                <label>Categoría</label>
+
+                                <!-- Categorias -->
+                                <select id="categoriaProducto">
+                                    <option>Selecciona una categoría</option>
+                                    <option>Granos y cereales</option>
+                                    <option>Abarrotes</option>
+                                    <option>Bebidas</option>
+                                    <option>Lácteos</option>
+                                    <option>Snacks</option>
+                                    <option>Aseo personal</option>
+                                    <option>Aseo hogar</option>
+                                    <option>Panadería</option>
+                                    <option>Otros</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label>Proveedor</label>
+                                <select id="selectProveedor">
+                                    <option>Selecciona un proveedor</option>
+                                    <option>No aplicable</option>
+                                </select>
+
+                            </div>
+                        </div>
+
+                        <div class="fila">
+                            <div>
+                                <label>Precio de compra</label>
+                                <div class="input-precio">
+                                    <span>$</span>
+                                    <input type="text" id="precioCompra" placeholder="0.00">
+                                </div>
+
+                                <label>Precio de venta</label>
+                                <div class="input-precio">
+                                    <span>$</span>
+                                    <input type="text" id="precioVenta" placeholder="0.00">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="fila">
+                            <div>
+                                <label>Unidad de medida</label>
+                                <!-- Categorias de unidad -->
+                                <select id="unidadProducto">
+                                    <option>Selecciona una unidad</option>
+                                    <option>Kilo</option>
+                                    <option>Gramos</option>
+                                    <option>Libra</option>
+                                    <option>Litro</option>
+                                    <option>Mililitros</option>
+                                    <option>Unidad</option>
+                                    <option>Pack</option>
+                                    <option>Cubeta</option>
+                                    <option>Atado</option>
+                                    <option>Manojo</option>
+                                    <option>Caja</option>
+                                    <option>Bolsa</option>
+                                </select>
+                            </div>
+
+                    
+                        </div>
+
+                    </div>
+
+                    <!-- Footer -->
+                    <div class="modal-footer">
+                        <button class="btn azul-btn" id="guardarProducto">Agregar</button>
+                        <button class="btn gris-btn" id="cancelarModal">Cancelar</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ===== MODAL EDITAR PRODUCTO ===== -->
+            <div class="modal" id="modalEditar">
+
+                <div class="modal-contenido">
+
+                    <!-- Header -->
+                    <div class="modal-header" style="background:#f39c12;">
+                        <h2>Editar Producto</h2>
+                        <span class="cerrar" id="cerrarEditar">&times;</span>
+                    </div>
+
+                    <!-- Body -->
+                    <div class="modal-body">
+
+                        <label>Código</label>
+                        <input type="text" id="editarCodigo">
+
+                        <label>Nombre</label>
+                        <input type="text" id="editarNombre">
+
+                        <div class="fila">
+                            <div>
+                                <label>Categoría</label>
+                                <select id="editarCategoria">
+                                    <option>Granos y cereales</option>
+                                    <option>Abarrotes</option>
+                                    <option>Bebidas</option>
+                                    <option>Lácteos</option>
+                                    <option>Snacks</option>
+                                    <option>Aseo personal</option>
+                                    <option>Aseo hogar</option>
+                                    <option>Panadería</option>
+                                    <option>Otros</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="fila">
+                            <div>
+                                <label>Precio de compra</label>
+                                <div class="input-precio">
+                                    <span>$</span>
+                                    <input type="text" id="editarPrecioCompra">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label>Precio de venta</label>
+                                <div class="input-precio">
+                                    <span>$</span>
+                                    <input type="text" id="editarPrecioVenta">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="fila">
+                            <div>
+                                <label>Unidad de medida</label>
+                                <select id="editarUnidad">
+                                    <option>Kilo</option>
+                                    <option>Gramos</option>
+                                    <option>Libra</option>
+                                    <option>Litro</option>
+                                    <option>Mililitros</option>
+                                    <option>Unidad</option>
+                                    <option>Pack</option>
+                                    <option>Cubeta</option>
+                                    <option>Atado</option>
+                                    <option>Manojo</option>
+                                    <option>Caja</option>
+                                    <option>Bolsa</option>
+                                </select>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Footer -->
+                    <div class="modal-footer">
+                        <button class="btn naranja-btn" id="guardarCambios">Guardar cambios</button>
+                        <button class="btn gris-btn" id="cancelarEditar">Cancelar</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ===== MODAL ELIMINAR PRODUCTO ===== -->
+            <div class="modal" id="modalEliminar">
+
+                <div class="modal-contenido">
+
+                    <!-- Header -->
+                    <div class="modal-header" style="background:#e74c3c;">
+                        <h2>Eliminar Producto</h2>
+                        <span class="cerrar" id="cerrarEliminar">&times;</span>
+                    </div>
+
+                    <!-- Body -->
+                    <div class="modal-body" style="text-align:center;">
+                        <div class="icono-alerta">
+                            <span class="material-symbols-outlined">warning</span>
+                        </div>
+
+                        <p style="font-size:18px; font-weight:bold;">
+                            ¿Estás seguro de eliminar este producto?
+                        </p>
+
+                        <p style="color:#777;">
+                            Esta acción no se puede deshacer.
+                        </p>
+
+                        <div style="margin-top:20px; padding:15px; background:#f5f5f5; border-radius:8px;">
+                            <p>Producto:</p>
+                            <h3 id="nombreEliminar" style="color:#e74c3c;"></h3>
+                        </div>
+
+                    </div>
+
+                    <!-- Footer -->
+                    <div class="modal-footer">
+
+                        <button class="btn rojo-btn" id="confirmarEliminar">
+                            <span class="material-symbols-outlined">delete</span>
+                            Eliminar
+                        </button>
+
+                        <button class="btn gris-btn" id="cancelarEliminar">Cancelar</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <script src="js/app.js"></script>
+            <script src="js/productos.js"></script>
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,47 @@
+[
+    {
+        "CateidCategoria": 1,
+        "CateNombre": "Granos y cereales",
+        "CateDescripcion": ""
+    },
+    {
+        "CateidCategoria": 2,
+        "CateNombre": "Abarrotes",
+        "CateDescripcion": ""
+    },
+    {
+        "CateidCategoria": 3,
+        "CateNombre": "Bebidas",
+        "CateDescripcion": ""
+    },
+    {
+        "CateidCategoria": 4,
+        "CateNombre": "Lácteos",
+        "CateDescripcion": ""
+    },
+    {
+        "CateidCategoria": 5,
+        "CateNombre": "Snacks",
+        "CateDescripcion": ""
+    },
+    {
+        "CateidCategoria": 6,
+        "CateNombre": "Aseo personal",
+        "CateDescripcion": ""
+    },
+    {
+        "CateidCategoria": 7,
+        "CateNombre": "Aseo hogar",
+        "CateDescripcion": ""
+    },
+    {
+        "CateidCategoria": 8,
+        "CateNombre": "Panadería",
+        "CateDescripcion": ""
+    },
+    {
+        "CateidCategoria": 9,
+        "CateNombre": "Otros",
+        "CateDescripcion": ""
+    }
+]

@@ -1,0 +1,86 @@
+[
+    {
+        "ProdidProducto": 1,
+        "ProCodigo": "P0001",
+        "TblCategoria_CateidCategoria": 1,
+        "TblProveedor_ProveidProveedor": 1,
+        "ProNombre": "Arroz Diana 500g",
+        "ProDescripcion": "",
+        "ProUnidadMedida": "Bolsa",
+        "ProPrecioCompra": 2200,
+        "ProPrecioVenta": 3200,
+        "ProEstado": "Activo"
+    },
+    {
+        "ProdidProducto": 2,
+        "ProCodigo": "P0002",
+        "TblCategoria_CateidCategoria": 1,
+        "TblProveedor_ProveidProveedor": 2,
+        "ProNombre": "Frijol Rojo 500g",
+        "ProDescripcion": "",
+        "ProUnidadMedida": "g",
+        "ProPrecioCompra": 2500,
+        "ProPrecioVenta": 3500,
+        "ProEstado": "Activo"
+    },
+    {
+        "ProdidProducto": 3,
+        "ProCodigo": "P0003",
+        "TblCategoria_CateidCategoria": 2,
+        "TblProveedor_ProveidProveedor": 2,
+        "ProNombre": "Aceite Premier 1L",
+        "ProDescripcion": "",
+        "ProUnidadMedida": "L",
+        "ProPrecioCompra": 9500,
+        "ProPrecioVenta": 10600,
+        "ProEstado": "Activo"
+    },
+    {
+        "ProdidProducto": 4,
+        "ProCodigo": "P0004",
+        "TblCategoria_CateidCategoria": 2,
+        "TblProveedor_ProveidProveedor": 5,
+        "ProNombre": "Azucar Incauca 1Kg",
+        "ProDescripcion": "",
+        "ProUnidadMedida": "Kg",
+        "ProPrecioCompra": 3200,
+        "ProPrecioVenta": 4500,
+        "ProEstado": "Activo"
+    },
+    {
+        "ProdidProducto": 5,
+        "ProCodigo": "P0005",
+        "TblCategoria_CateidCategoria": 3,
+        "TblProveedor_ProveidProveedor": 4,
+        "ProNombre": "Coca Cola 400ml",
+        "ProDescripcion": "",
+        "ProUnidadMedida": "ml",
+        "ProPrecioCompra": 2500,
+        "ProPrecioVenta": 2500,
+        "ProEstado": "Activo"
+    },
+    {
+        "TblCategoria_CateidCategoria": 7,
+        "TblProveedor_ProveidProveedor": null,
+        "ProNombre": "CACAO EN POLVO",
+        "ProDescripcion": "",
+        "ProUnidadMedida": "Bolsa",
+        "ProPrecioCompra": 10000,
+        "ProPrecioVenta": 100000,
+        "ProEstado": "Activo",
+        "ProdidProducto": 6,
+        "ProCodigo": "P0006"
+    },
+    {
+        "TblCategoria_CateidCategoria": 4,
+        "TblProveedor_ProveidProveedor": null,
+        "ProNombre": "POLLO X6 PRESAS",
+        "ProDescripcion": "",
+        "ProUnidadMedida": "Kilo",
+        "ProPrecioCompra": 10000,
+        "ProPrecioVenta": 100000,
+        "ProEstado": "Activo",
+        "ProdidProducto": 7,
+        "ProCodigo": "P0007"
+    }
+]
